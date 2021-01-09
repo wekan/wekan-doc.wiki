@@ -1,6 +1,6 @@
 ## 1) Create Backups first
 
-[Backup](https://github.com/wekan/wekan/wiki/Backup)
+[Backup](https://github.com/wekan/wekan-doc/wiki/Backup)
 
 Docker data is usually at `/var/lib/docker` or `/var/snap/docker/common/` (in Snap version of Docker).
 
@@ -33,11 +33,11 @@ docker-compose up -d
 
 a) [Repair MongoDB](https://github.com/wekan/wekan-mongodb/issues/6#issuecomment-424004116)
 
-b) [Using Meteor MongoDB to repair files](https://github.com/wekan/wekan/wiki/Export-from-Wekan-Sandstorm-grain-.zip-file)
+b) [Using Meteor MongoDB to repair files](https://github.com/wekan/wekan-doc/wiki/Export-from-Wekan-Sandstorm-grain-.zip-file)
 
 ## 6) Trying to upgrade Wekan?
 
-### 1) [Backup](https://github.com/wekan/wekan/wiki/Backup)
+### 1) [Backup](https://github.com/wekan/wekan-doc/wiki/Backup)
 
 ### 2a) Nice way:
 ```
@@ -73,4 +73,4 @@ Start Wekan
 ```
 docker-compose up -d
 ```
-[Restore](https://github.com/wekan/wekan/wiki/Backup)
+[Restore](https://github.com/wekan/wekan-doc/wiki/Backup)

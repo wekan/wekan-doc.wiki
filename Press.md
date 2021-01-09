@@ -38,7 +38,7 @@ Maxime Quandalle, original author of Wekan
 
 * [EthKan](https://github.com/EthKan)
 
-* [Friend](https://github.com/wekan/wekan/wiki/Friend)
+* [Friend](https://github.com/wekan/wekan-doc/wiki/Friend)
 
 # In Spanish
 

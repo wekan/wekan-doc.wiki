@@ -2,7 +2,7 @@
 
 ## Please store MongoDB database etc Wekan files to external SSD hardrive (or HDD)
 
-It's very easy to corrupt microSD card with a lot of writes. Please make [at least daily backups](https://github.com/wekan/wekan/wiki/Backup).
+It's very easy to corrupt microSD card with a lot of writes. Please make [at least daily backups](https://github.com/wekan/wekan-doc/wiki/Backup).
 
 ## Bundle files
 
@@ -21,7 +21,7 @@ Currently uses Node v12.17.0 and MongoDB v3.x or v4.x
 Built on arm64 server.
 Should work on RasPi3 and RasPi4 on Ubuntu 20.04 64bit arm64 or Raspberry Pi OS 64bit.
 Install info here:
-https://github.com/wekan/wekan/wiki/Raspberry-Pi
+https://github.com/wekan/wekan-doc/wiki/Raspberry-Pi
 ```
 You should always check what distro, node etc version it has, before downloading and installing.
 
@@ -222,7 +222,7 @@ you could install [postfix](https://github.com/wekan/wekan-bash-install-autoupgr
 MAIL_URL='smtp://127.0.0.1:25/'
 MAIL_FROM='Board Support <wekan@example.com>'
 ```
-It is much more recommended to use [email sending service like AWS SES or some other service](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail) that can ensure delivering email correctly, for Wekan email notifications etc.
+It is much more recommended to use [email sending service like AWS SES or some other service](https://github.com/wekan/wekan-doc/wiki/Troubleshooting-Mail) that can ensure delivering email correctly, for Wekan email notifications etc.
 
 ## 8. Optional: Nginx and Let's Encrypt SSL
 
@@ -401,7 +401,7 @@ sudo systemctl enable mongodb
 wget https://releases.wekan.team/raspi3/start-wekan.sh
 nano start-wekan.sh
 ```
-There edit [ROOT_URL to have your IP address or domain, and PORT for your localhost port](https://github.com/wekan/wekan/wiki/Settings). 
+There edit [ROOT_URL to have your IP address or domain, and PORT for your localhost port](https://github.com/wekan/wekan-doc/wiki/Settings). 
 
 You can also allow node to run on port 80, when you check where node is:
 ```
@@ -411,7 +411,7 @@ and then allow it:
 ```
 sudo setcap cap_net_bind_service=+ep /usr/local/bin/node
 ```
-[Adding users](https://github.com/wekan/wekan/wiki/Adding-users)
+[Adding users](https://github.com/wekan/wekan-doc/wiki/Adding-users)
 
 #### Upgrade bundle
 

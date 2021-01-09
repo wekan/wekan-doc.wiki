@@ -14,7 +14,7 @@ https://nosqlbooster.com/downloads
 
 For below scheduled backup scripts, no info from above of this wiki page is required. Backup scripts below have the required settings.
 
-This does backup of [Wekan+RocketChat snap databases](https://github.com/wekan/wekan/wiki/OAuth2) and php website etc.
+This does backup of [Wekan+RocketChat snap databases](https://github.com/wekan/wekan-doc/wiki/OAuth2) and php website etc.
 
 If you need to backup some remote server or cloud, you can use scp, or read [rclone docs](https://rclone.org/docs/) about how to configure saving to some other remote server or cloud.
 
@@ -323,7 +323,7 @@ cat board.json | xclip -se c
 ```
 Then paste to webbrowser Wekan Add Board / Import / From previous export.
 
-You can [save all MongoDB database content as JSON files](https://github.com/wekan/wekan/wiki/Export-from-Wekan-Sandstorm-grain-.zip-file). Files are base64 encoded in JSON files.
+You can [save all MongoDB database content as JSON files](https://github.com/wekan/wekan-doc/wiki/Export-from-Wekan-Sandstorm-grain-.zip-file). Files are base64 encoded in JSON files.
 
 Export board to Wekan JSON, and import as Wekan JSON can make some part of board to load, but you should check is some data missing.
 
@@ -563,7 +563,7 @@ makesRestore $1
 
 ## Docker Backup and Restore
 
-[Docker Backup and Restore](https://github.com/wekan/wekan/wiki/Export-Docker-Mongo-Data)
+[Docker Backup and Restore](https://github.com/wekan/wekan-doc/wiki/Export-Docker-Mongo-Data)
 
 [Wekan Docker Upgrade](https://github.com/wekan/wekan-mongodb#backup-before-upgrading)
 
@@ -577,4 +577,4 @@ makesRestore $1
 
 Download Wekan grain with arrow down download button to .zip file. You can restore it later.
 
-[Export data from Wekan Sandstorm grain .zip file](https://github.com/wekan/wekan/wiki/Export-from-Wekan-Sandstorm-grain-.zip-file)
+[Export data from Wekan Sandstorm grain .zip file](https://github.com/wekan/wekan-doc/wiki/Export-from-Wekan-Sandstorm-grain-.zip-file)

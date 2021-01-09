@@ -1,4 +1,4 @@
-Also see: [Excel and VBA](https://github.com/wekan/wekan/wiki/Excel-and-VBA)
+Also see: [Excel and VBA](https://github.com/wekan/wekan-doc/wiki/Excel-and-VBA)
 
 
 # THIS WORKS
@@ -94,7 +94,7 @@ meteor
 
 # FAQ
 ### I am getting `node-gyp` related issues.
-Make sure to install all required programs stated here, https://github.com/wekan/wekan/wiki/Install-Wekan-from-source-on-Windows#setup-required-dependencies
+Make sure to install all required programs stated here, https://github.com/wekan/wekan-doc/wiki/Install-Wekan-from-source-on-Windows#setup-required-dependencies
 
 ### I am getting `Error: Cannot find module 'fibers'` related problem.
 Make sure to run the command `meteor` instead of `node`.

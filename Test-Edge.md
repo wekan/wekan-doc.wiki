@@ -31,7 +31,7 @@ Why? Well, Wekan has no undo yet. If you delete Swimlane/List/Card, it's gone.
 That's why it's harder to reach in submenu. It's better to Arhive those,
 and unarchive.
 
-https://github.com/wekan/wekan/wiki/Backup
+https://github.com/wekan/wekan-doc/wiki/Backup
 
 You could test at other computer than your production.
 
@@ -81,7 +81,7 @@ image: wekanteam/wekan:v3.55
 ### How to change Docker version
 
 1) Backup first
-https://github.com/wekan/wekan/wiki/Backup
+https://github.com/wekan/wekan-doc/wiki/Backup
 
 ```
 docker-compose stop
@@ -137,7 +137,7 @@ docker-compose up -d --build
 1) Install local development version of Sandstorm to your laptop from https://sandstorm.io/install
 
 2) Download and install experimental version to your local Sandstorm:
-https://github.com/wekan/wekan/wiki/Sandstorm
+https://github.com/wekan/wekan-doc/wiki/Sandstorm
 Local sandstorm is at http://local.sandstorm.io:6080/ .
 
 3) Download your production Wekan grain .zip file with down arrow button. Upload to your dev local Sandstorm.

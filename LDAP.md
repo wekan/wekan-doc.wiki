@@ -17,9 +17,9 @@ You see all settings with:
 ```
 wekan.help | less
 ```
-For root-url, see [Settings](https://github.com/wekan/wekan/wiki/Settings)
+For root-url, see [Settings](https://github.com/wekan/wekan-doc/wiki/Settings)
 
-For Caddy/Wekan/RocketChat Snap settings, see [Snap install page](https://github.com/wekan/wekan-snap/wiki/Install), [OAuth2 page](https://github.com/wekan/wekan/wiki/OAuth2#snap) and [Caddy page](https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config). Instead of Caddy you can also use [Nginx](https://github.com/wekan/wekan/wiki/Nginx-Webserver-Config) or [Apache](https://github.com/wekan/wekan/wiki/Apache).
+For Caddy/Wekan/RocketChat Snap settings, see [Snap install page](https://github.com/wekan/wekan-snap/wiki/Install), [OAuth2 page](https://github.com/wekan/wekan-doc/wiki/OAuth2#snap) and [Caddy page](https://github.com/wekan/wekan-doc/wiki/Caddy-Webserver-Config). Instead of Caddy you can also use [Nginx](https://github.com/wekan/wekan-doc/wiki/Nginx-Webserver-Config) or [Apache](https://github.com/wekan/wekan-doc/wiki/Apache).
 
 ## LDAP Filter settings
 
@@ -161,7 +161,7 @@ services:
 
   wekandb:
     # All Wekan data is stored in MongoDB. For backup and restore, see:
-    #   https://github.com/wekan/wekan/wiki/Export-Docker-Mongo-Data
+    #   https://github.com/wekan/wekan-doc/wiki/Export-Docker-Mongo-Data
     image: mongo:4.0.3
     container_name: wekan-db
     restart: always
@@ -232,7 +232,7 @@ services:
       #---------------------------------------------------------------
       # == EMAIL SETTINGS ==
       # Email settings are required in both MAIL_URL and Admin Panel,
-      #   see https://github.com/wekan/wekan/wiki/Troubleshooting-Mail
+      #   see https://github.com/wekan/wekan-doc/wiki/Troubleshooting-Mail
       #   For SSL in email, change smtp:// to smtps://
       # NOTE: Special characters need to be url-encoded in MAIL_URL.
       #---------------------------------------------------------------

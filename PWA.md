@@ -1,4 +1,4 @@
-[Browser compatibility matrix](https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix)
+[Browser compatibility matrix](https://github.com/wekan/wekan-doc/wiki/Browser-compatibility-matrix)
 
 ## Install Wekan to homescreen icon and use fullscreen PWA
 

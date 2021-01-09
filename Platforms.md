@@ -7,12 +7,12 @@ Only newest Wekan is supported. Please check you are running newest Wekan, becau
 ## Related 
 
 * [Wekan new release ChangeLog](https://github.com/wekan/wekan/blob/master/CHANGELOG.md)
-* [Adding Users](https://github.com/wekan/wekan/wiki/Adding-users)
-* [Forgot Password](https://github.com/wekan/wekan/wiki/Forgot-Password)
-* [Settings](https://github.com/wekan/wekan/wiki/Settings)
-* [Email](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail)
-* **[Backup and Restore](https://github.com/wekan/wekan/wiki/Backup) <=== VERY CRITICAL. DO AUTOMATICALLY OFTEN !!**
-* [Logs and Stats](https://github.com/wekan/wekan/wiki/Logs)
+* [Adding Users](https://github.com/wekan/wekan-doc/wiki/Adding-users)
+* [Forgot Password](https://github.com/wekan/wekan-doc/wiki/Forgot-Password)
+* [Settings](https://github.com/wekan/wekan-doc/wiki/Settings)
+* [Email](https://github.com/wekan/wekan-doc/wiki/Troubleshooting-Mail)
+* **[Backup and Restore](https://github.com/wekan/wekan-doc/wiki/Backup) <=== VERY CRITICAL. DO AUTOMATICALLY OFTEN !!**
+* [Logs and Stats](https://github.com/wekan/wekan-doc/wiki/Logs)
 * [Wekan bug reports and feature requests](https://github.com/wekan/wekan/issues)
 * [Proxy](https://github.com/wekan/wekan/issues/1480)
 
@@ -35,30 +35,30 @@ Only newest Wekan is supported. Please check you are running newest Wekan, becau
 
 ***
 * Cloud: Some additional info
-  * [AWS](https://github.com/wekan/wekan/wiki/AWS)
-  * [Azure](https://github.com/wekan/wekan/wiki/Azure)
-  * [OpenShift](https://github.com/wekan/wekan/wiki/OpenShift)
+  * [AWS](https://github.com/wekan/wekan-doc/wiki/AWS)
+  * [Azure](https://github.com/wekan/wekan-doc/wiki/Azure)
+  * [OpenShift](https://github.com/wekan/wekan-doc/wiki/OpenShift)
 
 ***
 
 ## Production: SaaS, Wekan ready paid services, just start using.
 
-* [Cloudron](https://github.com/wekan/wekan/wiki/Cloudron) - Standalone Wekan
-* [Indiehosters](https://github.com/wekan/wekan/wiki/Indiehosters) - Standalone Wekan
-* [Scalingo](https://github.com/wekan/wekan/wiki/Scalingo) - Standalone Wekan
+* [Cloudron](https://github.com/wekan/wekan-doc/wiki/Cloudron) - Standalone Wekan
+* [Indiehosters](https://github.com/wekan/wekan-doc/wiki/Indiehosters) - Standalone Wekan
+* [Scalingo](https://github.com/wekan/wekan-doc/wiki/Scalingo) - Standalone Wekan
 
 ## <a name="ProductionDocker"></a>Not exposed to Internet: Docker. No automatic upgrades.
 
 Keep backups, Docker is more complex than others above. Use only if you have time to test new release first, and it's critical nothing gets broken. Because Docker does not have automatic updates, please keep behind firewall, without any ports open to Internet, because Wekan gets new security etc updates to Node.js and other dependencies often.
 
-* [Docker](https://github.com/wekan/wekan/wiki/Docker)
-  * [Windows](https://github.com/wekan/wekan/wiki/Windows) + build from source
-  * [Mac](https://github.com/wekan/wekan/wiki/Mac)
-  * [SLES 64bit](https://github.com/wekan/wekan/wiki/Install-Wekan-Docker-on-SUSE-Linux-Enterprise-Server-12-SP1)
+* [Docker](https://github.com/wekan/wekan-doc/wiki/Docker)
+  * [Windows](https://github.com/wekan/wekan-doc/wiki/Windows) + build from source
+  * [Mac](https://github.com/wekan/wekan-doc/wiki/Mac)
+  * [SLES 64bit](https://github.com/wekan/wekan-doc/wiki/Install-Wekan-Docker-on-SUSE-Linux-Enterprise-Server-12-SP1)
 * [Proxy](https://github.com/wekan/wekan/issues/1480)
 
 *** 
-## Not exposed to Internet: Bundle for [RasPi 3, arm64, Windows and any Node+Mongo CPU architectures](https://github.com/wekan/wekan/wiki/Raspberry-Pi). No automatic updates, no sandboxing.
+## Not exposed to Internet: Bundle for [RasPi 3, arm64, Windows and any Node+Mongo CPU architectures](https://github.com/wekan/wekan-doc/wiki/Raspberry-Pi). No automatic updates, no sandboxing.
 
 New at 2019-06-30. If CPU architecture has enough RAM and fast harddisk, it can be used, but there
 is no automatic updates and no sandboxing.
@@ -90,22 +90,22 @@ npm install node-gyp node-pre-gyp fibers
 cd ../../..
 ```
 Then modify `start-wekan.sh` or `start-wekan.bat` for Node and MongoDB paths.
-See [Raspberry Pi page](https://github.com/wekan/wekan/wiki/Raspberry-Pi) for info about systemd etc.
+See [Raspberry Pi page](https://github.com/wekan/wekan-doc/wiki/Raspberry-Pi) for info about systemd etc.
 
 ***
 
 ## <a name="Development"></a>Development: Not updated automatically.
-* [Virtual appliance](https://github.com/wekan/wekan/wiki/virtual-appliance) - old
-* [Source](https://github.com/wekan/wekan/wiki/Source) for development usage only. Source, Snap, Docker, Sandstorm, Meteor bundle and Windows build instructions.
-* [Vagrant](https://github.com/wekan/wekan/wiki/Vagrant)
+* [Virtual appliance](https://github.com/wekan/wekan-doc/wiki/virtual-appliance) - old
+* [Source](https://github.com/wekan/wekan-doc/wiki/Source) for development usage only. Source, Snap, Docker, Sandstorm, Meteor bundle and Windows build instructions.
+* [Vagrant](https://github.com/wekan/wekan-doc/wiki/Vagrant)
 * Upcoming:
-  * [Friend](https://github.com/wekan/wekan/wiki/Friend) - Snap Standalone Wekan
+  * [Friend](https://github.com/wekan/wekan-doc/wiki/Friend) - Snap Standalone Wekan
 
 ## Operating Systems
 
-* [Debian 64bit](https://github.com/wekan/wekan/wiki/Debian)
-* [SmartOS](https://github.com/wekan/wekan/wiki/SmartOS)
-* [FreeBSD](https://github.com/wekan/wekan/wiki/FreeBSD)
+* [Debian 64bit](https://github.com/wekan/wekan-doc/wiki/Debian)
+* [SmartOS](https://github.com/wekan/wekan-doc/wiki/SmartOS)
+* [FreeBSD](https://github.com/wekan/wekan-doc/wiki/FreeBSD)
 
 ## NAS
 
@@ -113,12 +113,12 @@ See [Raspberry Pi page](https://github.com/wekan/wekan/wiki/Raspberry-Pi) for in
 
 ## Other Clouds. Can have some restrictions, like: Requires from source install, has restricted 2.x kernel, does not support websockets, or not tested yet.
 
-* [Uberspace](https://github.com/wekan/wekan/wiki/Install-latest-Wekan-release-on-Uberspace)
-* [OVH and Kimsufi](https://github.com/wekan/wekan/wiki/OVH)
-* [OpenVZ](https://github.com/wekan/wekan/wiki/OpenVZ)
-* [Heroku](https://github.com/wekan/wekan/wiki/Heroku) ?
-* [Google Cloud](https://github.com/wekan/wekan/wiki/Google-Cloud) ?
-* [Cloud Foundry](https://github.com/wekan/wekan/wiki/Cloud-Foundry) ?
+* [Uberspace](https://github.com/wekan/wekan-doc/wiki/Install-latest-Wekan-release-on-Uberspace)
+* [OVH and Kimsufi](https://github.com/wekan/wekan-doc/wiki/OVH)
+* [OpenVZ](https://github.com/wekan/wekan-doc/wiki/OpenVZ)
+* [Heroku](https://github.com/wekan/wekan-doc/wiki/Heroku) ?
+* [Google Cloud](https://github.com/wekan/wekan-doc/wiki/Google-Cloud) ?
+* [Cloud Foundry](https://github.com/wekan/wekan-doc/wiki/Cloud-Foundry) ?
 
 ## Does not work yet: [DEB/RPM packages at Packager.io](https://packager.io/gh/wekan/wekan)
 
@@ -127,12 +127,12 @@ New at 2019-08-04. For Ubuntu, Debian, CentOS and SLES.
 
 # More
 
-[Features](https://github.com/wekan/wekan/wiki/Features)
+[Features](https://github.com/wekan/wekan-doc/wiki/Features)
 
-[Integrations](https://github.com/wekan/wekan/wiki/Integrations)
+[Integrations](https://github.com/wekan/wekan-doc/wiki/Integrations)
 
-[install_source]: https://github.com/wekan/wekan/wiki/Install-and-Update#install-manually-from-source
-[installsource_windows]: https://github.com/wekan/wekan/wiki/Install-Wekan-from-source-on-Windows
+[install_source]: https://github.com/wekan/wekan-doc/wiki/Install-and-Update#install-manually-from-source
+[installsource_windows]: https://github.com/wekan/wekan-doc/wiki/Install-Wekan-from-source-on-Windows
 [cloudron_button]: https://cloudron.io/img/button.svg
 [cloudron_install]: https://cloudron.io/button.html?app=io.wekan.cloudronapp
 [docker_image]: https://hub.docker.com/r/wekanteam/wekan/

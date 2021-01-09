@@ -1,6 +1,6 @@
 ## Repair Docker
 
-[Repair Docker](https://github.com/wekan/wekan/wiki/Repair-Docker)
+[Repair Docker](https://github.com/wekan/wekan-doc/wiki/Repair-Docker)
 
 ## Using only Docker commands
 
@@ -69,9 +69,9 @@ quay.io/wekan/wekan
 
 ## Backup and Upgrade
 
-[Import/Export MongoDB data to/from Docker container](https://github.com/wekan/wekan/wiki/Export-Docker-Mongo-Data)
+[Import/Export MongoDB data to/from Docker container](https://github.com/wekan/wekan-doc/wiki/Export-Docker-Mongo-Data)
 
-[Move Docker containers to other computer](https://github.com/wekan/wekan/wiki/Move-Docker-containers-to-other-computer), needs more details
+[Move Docker containers to other computer](https://github.com/wekan/wekan-doc/wiki/Move-Docker-containers-to-other-computer), needs more details
 
 ### Backup before upgrade
 ```
@@ -127,25 +127,25 @@ TODO: [Docker Compose: Wekan <=> MongoDB <=> ToroDB => MySQL read-only mirroring
 
 ## OpenShift
 
-[OpenShift](https://github.com/wekan/wekan/wiki/OpenShift)
+[OpenShift](https://github.com/wekan/wekan-doc/wiki/OpenShift)
 
 ## SLES
 
-[SLES SP1](https://github.com/wekan/wekan/wiki/Install-Wekan-Docker-on-SUSE-Linux-Enterprise-Server-12-SP1)
+[SLES SP1](https://github.com/wekan/wekan-doc/wiki/Install-Wekan-Docker-on-SUSE-Linux-Enterprise-Server-12-SP1)
 
 ## Rancher
 
-[Rancher Rancher Active Proxy](https://github.com/wekan/wekan/wiki/Rancher---Rancher-Active-Proxy---Wekan-MongoDB-Docker)
+[Rancher Rancher Active Proxy](https://github.com/wekan/wekan-doc/wiki/Rancher---Rancher-Active-Proxy---Wekan-MongoDB-Docker)
 
 ## Testing
 
-[Install for testing](https://github.com/wekan/wekan/wiki/Install-Wekan-Docker-for-testing)
+[Install for testing](https://github.com/wekan/wekan-doc/wiki/Install-Wekan-Docker-for-testing)
 
 ## Production
 
-[Production setup for thousands of users with Docker at AWS](https://github.com/wekan/wekan/wiki/AWS)
+[Production setup for thousands of users with Docker at AWS](https://github.com/wekan/wekan-doc/wiki/AWS)
 
-[Other way to do production](https://github.com/wekan/wekan/wiki/Install-Wekan-Docker-in-production)
+[Other way to do production](https://github.com/wekan/wekan-doc/wiki/Install-Wekan-Docker-in-production)
 
 ## External MongoDB auth
 
@@ -216,6 +216,6 @@ sudo docker-compose up -d --build
 
 ## Webserver Config
 
-* [Caddy Webserver Config](https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config)
-* [Nginx Webserver Config](https://github.com/wekan/wekan/wiki/Nginx-Webserver-Config)
-* [Apache Webserver Config](https://github.com/wekan/wekan/wiki/Apache)
+* [Caddy Webserver Config](https://github.com/wekan/wekan-doc/wiki/Caddy-Webserver-Config)
+* [Nginx Webserver Config](https://github.com/wekan/wekan-doc/wiki/Nginx-Webserver-Config)
+* [Apache Webserver Config](https://github.com/wekan/wekan-doc/wiki/Apache)

@@ -12,7 +12,7 @@ export ROOT_URL=http://localhost:2000`
 export PORT=2000
 export MONGO_URL='mongodb://127.0.0.1:27017/wekan'
 ```
-[More info about ROOT_URL](https://github.com/wekan/wekan/wiki/Settings)
+[More info about ROOT_URL](https://github.com/wekan/wekan-doc/wiki/Settings)
 
 8. Edit `start-wekan.sh` so that it starts in bundle directory command `node main.js`
 
@@ -23,8 +23,8 @@ export MONGO_URL='mongodb://127.0.0.1:27017/wekan'
 
 ## Docker
 
-- [Repair Docker](https://github.com/wekan/wekan/wiki/Repair-Docker)
-- [Docker](https://github.com/wekan/wekan/wiki/Docker)
+- [Repair Docker](https://github.com/wekan/wekan-doc/wiki/Repair-Docker)
+- [Docker](https://github.com/wekan/wekan-doc/wiki/Docker)
 - [Docker Dev Environment](https://github.com/wekan/wekan-dev)
 
 If you don't need to build Wekan, use prebuilt container with docker-compose.yml from https://github.com/wekan/wekan like this:

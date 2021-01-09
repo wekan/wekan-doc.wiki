@@ -1,6 +1,6 @@
 ### Install for example from:
-- [Snap](https://github.com/wekan/wekan/wiki/Snap)
-- [Docker](https://github.com/wekan/wekan/wiki/Docker)
+- [Snap](https://github.com/wekan/wekan-doc/wiki/Snap)
+- [Docker](https://github.com/wekan/wekan-doc/wiki/Docker)
 
 *Make sure you are running at least **v2.21***
 
@@ -151,4 +151,4 @@ You may also find it useful to look at the following configuration information:
 https://login.microsoftonline.com/**the-tenant-name-for-your-organization**/v2.0/.well-known/openid-configuration
 
 Some Azure links also at wiki page about moving from Sandstorm to Docker/Snap , and using Docker Swarm:
-- https://github.com/wekan/wekan/wiki/Export-from-Wekan-Sandstorm-grain-.zip-file#azure-links
+- https://github.com/wekan/wekan-doc/wiki/Export-from-Wekan-Sandstorm-grain-.zip-file#azure-links

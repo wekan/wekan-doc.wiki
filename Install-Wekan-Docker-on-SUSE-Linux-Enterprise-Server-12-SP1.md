@@ -1,6 +1,6 @@
 More complete Docker info at:
 
-* [Docker](https://github.com/wekan/wekan/wiki/Docker)
+* [Docker](https://github.com/wekan/wekan-doc/wiki/Docker)
 
 Tested to work on AWS cloud:
 

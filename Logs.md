@@ -1,4 +1,4 @@
-https://github.com/wekan/wekan/wiki/Features#Stats
+https://github.com/wekan/wekan-doc/wiki/Features#Stats
 
 Or
 

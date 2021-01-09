@@ -4,7 +4,7 @@
 - [University of Campinas - Unicamp Minicloud](https://openpower.ic.unicamp.br)
 
 [xet7](https://github.com/xet7), as maintainer of [Wekan](https://wekan.github.io), got access to ppc64le at
-at University of Campinas - Unicamp Minicloud. Unicamp is member of [OpenPOWER Foundation](https://openpowerfoundation.org). At Minicloud OpenStack, xet7 created Ubuntu 20.10 VM, and at 2020-12-22 ported Wekan to ppc64le very similarly like previously for [s390x](https://github.com/wekan/wekan/wiki/s390x).
+at University of Campinas - Unicamp Minicloud. Unicamp is member of [OpenPOWER Foundation](https://openpowerfoundation.org). At Minicloud OpenStack, xet7 created Ubuntu 20.10 VM, and at 2020-12-22 ported Wekan to ppc64le very similarly like previously for [s390x](https://github.com/wekan/wekan-doc/wiki/s390x).
 
 ## About MongoDB for OpenPower
 
@@ -24,15 +24,15 @@ Other options:
 
 ## Install
 
-Installing is similar like at https://github.com/wekan/wekan/wiki/Raspberry-Pi
+Installing is similar like at https://github.com/wekan/wekan-doc/wiki/Raspberry-Pi
 
 You can start it with start-wekan.sh from https://github.com/wekan/wekan or add SystemD service.
 
-Setup ROOT_URL like described at https://github.com/wekan/wekan/wiki/Settings
+Setup ROOT_URL like described at https://github.com/wekan/wekan-doc/wiki/Settings
 
-At https://github.com/wekan/wekan/wiki is also info about Caddy/Nginx/Apache etc.
+At https://github.com/wekan/wekan-doc/wiki is also info about Caddy/Nginx/Apache etc.
 
-Some related links also at https://github.com/wekan/wekan/wiki/Platforms
+Some related links also at https://github.com/wekan/wekan-doc/wiki/Platforms
 
 ## How this ppc64le bundle package was created
 

@@ -1,6 +1,6 @@
 **NOTE**:
 - [Newest Node/Mongo/Meteor versions](https://github.com/wekan/wekan/blob/master/Dockerfile).
-- For x64 wekan-VERSION.zip is at https://releases.wekan.team and some related install info https://github.com/wekan/wekan/wiki/Raspberry-Pi
+- For x64 wekan-VERSION.zip is at https://releases.wekan.team and some related install info https://github.com/wekan/wekan-doc/wiki/Raspberry-Pi
 
 **Purpose**: Install latest Wekan release on [Uberspace](https://uberspace.de/) 6 and run as [daemontools](https://cr.yp.to/daemontools/faq/create.html) service in local userspace.
 
@@ -29,7 +29,7 @@ Or you can run it automatically.
 ## Install Wekan (v0.63) on Uberspace 6 by Noodle / Chris
 ## 
 ## Sources: 
-## https://github.com/wekan/wekan/wiki/Install-and-Update#manual-installation-steps
+## https://github.com/wekan/wekan-doc/wiki/Install-and-Update#manual-installation-steps
 ## https://wiki.uberspace.de/database:mongodb
 ## https://wiki.uberspace.de/development:nodejs
 ## https://wiki.uberspace.de/system:daemontools

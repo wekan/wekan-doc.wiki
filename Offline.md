@@ -50,7 +50,7 @@ sudo snap install wekan
 7. At offline computer, install virtualbox and import wekan.ova
 
 8. Set virtualbox network to bridged:
-https://github.com/wekan/wekan/wiki/virtual-appliance#how-to-use
+https://github.com/wekan/wekan-doc/wiki/virtual-appliance#how-to-use
 
 9. Start VirtualBox and Ubuntu
 

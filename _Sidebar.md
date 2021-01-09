@@ -2,23 +2,23 @@
 
 # <a name="General"></a>General
 
-* [About](https://github.com/wekan/wekan/wiki)
+* [About](https://github.com/wekan/wekan-doc/wiki)
 * [No UI major redesign](https://github.com/wekan/wekan/issues/2939)
-* [Test Edge](https://github.com/wekan/wekan/wiki/Test-Edge)
-* [FAQ](https://github.com/wekan/wekan/wiki/FAQ)
-* [IRC FAQ](https://github.com/wekan/wekan/wiki/IRC-FAQ) - answers to questions asked at IRC
+* [Test Edge](https://github.com/wekan/wekan-doc/wiki/Test-Edge)
+* [FAQ](https://github.com/wekan/wekan-doc/wiki/FAQ)
+* [IRC FAQ](https://github.com/wekan/wekan-doc/wiki/IRC-FAQ) - answers to questions asked at IRC
 * [Roadmap](https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-open-source-kanban-board-with-mit-license) - board at Wekan demo
-* [Team](https://github.com/wekan/wekan/wiki/Team)
-* [Press](https://github.com/wekan/wekan/wiki/Press)
+* [Team](https://github.com/wekan/wekan-doc/wiki/Team)
+* [Press](https://github.com/wekan/wekan-doc/wiki/Press)
 * [Blog](https://blog.wekan.team)
-* [NOT related to Wekan](https://github.com/wekan/wekan/wiki/NOT-related-to-Wekan)
+* [NOT related to Wekan](https://github.com/wekan/wekan-doc/wiki/NOT-related-to-Wekan)
 * [Wekan vs Trello vs Restyaboard](Wekan-vs-Trello-vs-Restyaboard)
 
 # <a name="Support"></a>Support priorities for new features and bugfixes
 
 1) [Commercial Support](https://wekan.team/commercial-support/)
 2) [Community Support](https://github.com/wekan/wekan/issues)
-3) [Debugging](https://github.com/wekan/wekan/wiki/Debugging)
+3) [Debugging](https://github.com/wekan/wekan-doc/wiki/Debugging)
 
 # <a name="Security"></a>Security
 
@@ -27,103 +27,103 @@
 
 # Backup
 
-* [Backup and Restore](https://github.com/wekan/wekan/wiki/Backup)
+* [Backup and Restore](https://github.com/wekan/wekan-doc/wiki/Backup)
 
 # <a name="Repair"></a>Repair
 
-* [Using Meteor MongoDB to repair files](https://github.com/wekan/wekan/wiki/Export-from-Wekan-Sandstorm-grain-.zip-file)
+* [Using Meteor MongoDB to repair files](https://github.com/wekan/wekan-doc/wiki/Export-from-Wekan-Sandstorm-grain-.zip-file)
 * [Repair MongoDB](https://github.com/wekan/wekan-mongodb/issues/6#issuecomment-424004116)
-* [If board does not open and keeps loading](https://github.com/wekan/wekan/wiki/If-board-does-not-open-and-keeps-loading)
-* [Repair Docker](https://github.com/wekan/wekan/wiki/Repair-Docker)
+* [If board does not open and keeps loading](https://github.com/wekan/wekan-doc/wiki/If-board-does-not-open-and-keeps-loading)
+* [Repair Docker](https://github.com/wekan/wekan-doc/wiki/Repair-Docker)
 
 # <a name="Themes"></a> Themes
 
-* [Themes](https://github.com/wekan/wekan/wiki/Custom-CSS-themes)
-* [Dark Mode](https://github.com/wekan/wekan/wiki/Dark-Mode)
+* [Themes](https://github.com/wekan/wekan-doc/wiki/Custom-CSS-themes)
+* [Dark Mode](https://github.com/wekan/wekan-doc/wiki/Dark-Mode)
 
 # <a name="Features"></a>Features
 
-* [Features](https://github.com/wekan/wekan/wiki/Features)
-* [Accounts Lockout: Brute force login protection](https://github.com/wekan/wekan/wiki/Accounts-Lockout)
-* [Custom Logo](https://github.com/wekan/wekan/wiki/Custom-Logo)
+* [Features](https://github.com/wekan/wekan-doc/wiki/Features)
+* [Accounts Lockout: Brute force login protection](https://github.com/wekan/wekan-doc/wiki/Accounts-Lockout)
+* [Custom Logo](https://github.com/wekan/wekan-doc/wiki/Custom-Logo)
 * [Gantt Chart](https://github.com/wekan/wekan/issues/2870#issuecomment-695041746)
-* [Admin: Impersonate user](https://github.com/wekan/wekan/wiki/Impersonate-user)
-* [Emoji](https://github.com/wekan/wekan/wiki/Emoji) etc syntax
-* [Numbered text](https://github.com/wekan/wekan/wiki/Numbered-text) syntax
-* [Time Tracking](https://github.com/wekan/wekan/wiki/Time-Tracking)
-* [Subtasks](https://github.com/wekan/wekan/wiki/Subtasks) <== Has fix
-* [Templates](https://github.com/wekan/wekan/wiki/Templates)
-* [Archive and Delete](https://github.com/wekan/wekan/wiki/Archive-and-Delete)
-* [Adding Users](https://github.com/wekan/wekan/wiki/Adding-users)
-* [LDAP](https://github.com/wekan/wekan/wiki/LDAP)
-* [Keycloak](https://github.com/wekan/wekan/wiki/Keycloak)
-* [Google login](https://github.com/wekan/wekan/wiki/Google-login)
-* [Azure](https://github.com/wekan/wekan/wiki/Azure)
-* [OAuth2](https://github.com/wekan/wekan/wiki/OAuth2), Auth0, GitLab, RocketChat
-* [Oracle OIM on premise using OAuth2](https://github.com/wekan/wekan/wiki/Oracle-OIM)
-* [ADFS 4.0 using OAuth2 and OpenID](https://github.com/wekan/wekan/wiki/ADFS)
-* [Nextcloud](https://github.com/wekan/wekan/wiki/Nextcloud)
-* [CAS](https://github.com/wekan/wekan/wiki/CAS) Please test
-* [SAML](https://github.com/wekan/wekan/wiki/SAML) Please test
-* [IFTTT](https://github.com/wekan/wekan/wiki/IFTTT)
-* [Custom Fields](https://github.com/wekan/wekan/wiki/Custom-Fields)
-* [Due Date](https://github.com/wekan/wekan/wiki/Due-Date)
-* [Forgot Password](https://github.com/wekan/wekan/wiki/Forgot-Password)
-* [Requirements](https://github.com/wekan/wekan/wiki/Requirements)
-* [Translations](https://github.com/wekan/wekan/wiki/Translations)
-* [Roadmap](https://github.com/wekan/wekan/wiki/Roadmap)
+* [Admin: Impersonate user](https://github.com/wekan/wekan-doc/wiki/Impersonate-user)
+* [Emoji](https://github.com/wekan/wekan-doc/wiki/Emoji) etc syntax
+* [Numbered text](https://github.com/wekan/wekan-doc/wiki/Numbered-text) syntax
+* [Time Tracking](https://github.com/wekan/wekan-doc/wiki/Time-Tracking)
+* [Subtasks](https://github.com/wekan/wekan-doc/wiki/Subtasks) <== Has fix
+* [Templates](https://github.com/wekan/wekan-doc/wiki/Templates)
+* [Archive and Delete](https://github.com/wekan/wekan-doc/wiki/Archive-and-Delete)
+* [Adding Users](https://github.com/wekan/wekan-doc/wiki/Adding-users)
+* [LDAP](https://github.com/wekan/wekan-doc/wiki/LDAP)
+* [Keycloak](https://github.com/wekan/wekan-doc/wiki/Keycloak)
+* [Google login](https://github.com/wekan/wekan-doc/wiki/Google-login)
+* [Azure](https://github.com/wekan/wekan-doc/wiki/Azure)
+* [OAuth2](https://github.com/wekan/wekan-doc/wiki/OAuth2), Auth0, GitLab, RocketChat
+* [Oracle OIM on premise using OAuth2](https://github.com/wekan/wekan-doc/wiki/Oracle-OIM)
+* [ADFS 4.0 using OAuth2 and OpenID](https://github.com/wekan/wekan-doc/wiki/ADFS)
+* [Nextcloud](https://github.com/wekan/wekan-doc/wiki/Nextcloud)
+* [CAS](https://github.com/wekan/wekan-doc/wiki/CAS) Please test
+* [SAML](https://github.com/wekan/wekan-doc/wiki/SAML) Please test
+* [IFTTT](https://github.com/wekan/wekan-doc/wiki/IFTTT)
+* [Custom Fields](https://github.com/wekan/wekan-doc/wiki/Custom-Fields)
+* [Due Date](https://github.com/wekan/wekan-doc/wiki/Due-Date)
+* [Forgot Password](https://github.com/wekan/wekan-doc/wiki/Forgot-Password)
+* [Requirements](https://github.com/wekan/wekan-doc/wiki/Requirements)
+* [Translations](https://github.com/wekan/wekan-doc/wiki/Translations)
+* [Roadmap](https://github.com/wekan/wekan-doc/wiki/Roadmap)
 * [Fix Export board menu not visible on some boards](https://github.com/wekan/wekan/issues/1060)
-* [Integrations](https://github.com/wekan/wekan/wiki/Integrations)
+* [Integrations](https://github.com/wekan/wekan-doc/wiki/Integrations)
 * [RAM usage](https://github.com/wekan/wekan/issues/1088#issuecomment-311843230)
 * [Demo](https://wekan.indie.host/b/t2YaGmyXgNkppcFBq/wekan-fork-roadmap)
-* [Swimlane Documentation](https://github.com/wekan/wekan/wiki/Swimlanes)
-* [Wekan Markdown](https://github.com/wekan/wekan/wiki/Wekan-Markdown)
+* [Swimlane Documentation](https://github.com/wekan/wekan-doc/wiki/Swimlanes)
+* [Wekan Markdown](https://github.com/wekan/wekan-doc/wiki/Wekan-Markdown)
 
 # Email
 
-* [Email](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail)
+* [Email](https://github.com/wekan/wekan-doc/wiki/Troubleshooting-Mail)
 
 # Logs and Stats
 
-* [Logs](https://github.com/wekan/wekan/wiki/Logs)
-* [Stats](https://github.com/wekan/wekan/wiki/Features#stats)
+* [Logs](https://github.com/wekan/wekan-doc/wiki/Logs)
+* [Stats](https://github.com/wekan/wekan-doc/wiki/Features#stats)
 
 # <a name="Migrating"></a>Migrating
 
-* [From Trello](https://github.com/wekan/wekan/wiki/Migrating-from-Trello)
-* [From old Wekan manually](https://github.com/wekan/wekan/wiki/Migrating-from-old-Wekan-manually)
+* [From Trello](https://github.com/wekan/wekan-doc/wiki/Migrating-from-Trello)
+* [From old Wekan manually](https://github.com/wekan/wekan-doc/wiki/Migrating-from-old-Wekan-manually)
 
 # <a name="Settings"></a>Required Settings
 
 * [Ports, hostsfile, how Internet works](https://github.com/wekan/wekan/issues/2896)
-* [ROOT_URL Settings](https://github.com/wekan/wekan/wiki/Settings)
+* [ROOT_URL Settings](https://github.com/wekan/wekan-doc/wiki/Settings)
 
 # <a name="Platforms"></a>Download
 
-* [Download Wekan for various Platforms](https://github.com/wekan/wekan/wiki/Platforms): Supported by xet7, Operating Systems, NAS, Cloud
+* [Download Wekan for various Platforms](https://github.com/wekan/wekan-doc/wiki/Platforms): Supported by xet7, Operating Systems, NAS, Cloud
 
 # <a name="Webservers"></a>Webservers
 
-* [Caddy](https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config)
-* [Nginx](https://github.com/wekan/wekan/wiki/Nginx-Webserver-Config)
-* [Apache](https://github.com/wekan/wekan/wiki/Apache)
+* [Caddy](https://github.com/wekan/wekan-doc/wiki/Caddy-Webserver-Config)
+* [Nginx](https://github.com/wekan/wekan-doc/wiki/Nginx-Webserver-Config)
+* [Apache](https://github.com/wekan/wekan-doc/wiki/Apache)
 * [OpenLiteSpeed](https://github.com/wekan/wekan/issues/3334#issuecomment-723651328)
-* [Let's Encrypt and Google Auth](https://github.com/wekan/wekan/wiki/Let's-Encrypt-and-Google-Auth)
+* [Let's Encrypt and Google Auth](https://github.com/wekan/wekan-doc/wiki/Let's-Encrypt-and-Google-Auth)
 * [TLS with Node.js](https://github.com/wekan/wekan/issues/916)
-* [Traefik and self-signed SSL certs](https://github.com/wekan/wekan/wiki/Traefik-and-self-signed-SSL-certs)
+* [Traefik and self-signed SSL certs](https://github.com/wekan/wekan-doc/wiki/Traefik-and-self-signed-SSL-certs)
 
 # REST API Docs
 
-* [Login](https://github.com/wekan/wekan/wiki/REST-API)
-* [User](https://github.com/wekan/wekan/wiki/REST-API-User)
-* [Role](https://github.com/wekan/wekan/wiki/REST-API-Role)
-* [Boards](https://github.com/wekan/wekan/wiki/REST-API-Boards)
-* [Lists](https://github.com/wekan/wekan/wiki/REST-API-Lists)
-* [Cards](https://github.com/wekan/wekan/wiki/REST-API-Cards)
-* [Checklists](https://github.com/wekan/wekan/wiki/REST-API-Checklists)
-* [Swimlanes](https://github.com/wekan/wekan/wiki/REST-API-Swimlanes)
-* [Custom Fields](https://github.com/wekan/wekan/wiki/REST-API-Custom-Fields)
-* [Integrations](https://github.com/wekan/wekan/wiki/REST-API-Integrations)
+* [Login](https://github.com/wekan/wekan-doc/wiki/REST-API)
+* [User](https://github.com/wekan/wekan-doc/wiki/REST-API-User)
+* [Role](https://github.com/wekan/wekan-doc/wiki/REST-API-Role)
+* [Boards](https://github.com/wekan/wekan-doc/wiki/REST-API-Boards)
+* [Lists](https://github.com/wekan/wekan-doc/wiki/REST-API-Lists)
+* [Cards](https://github.com/wekan/wekan-doc/wiki/REST-API-Cards)
+* [Checklists](https://github.com/wekan/wekan-doc/wiki/REST-API-Checklists)
+* [Swimlanes](https://github.com/wekan/wekan-doc/wiki/REST-API-Swimlanes)
+* [Custom Fields](https://github.com/wekan/wekan-doc/wiki/REST-API-Custom-Fields)
+* [Integrations](https://github.com/wekan/wekan-doc/wiki/REST-API-Integrations)
 
 # REST API issue
 
@@ -131,37 +131,37 @@
 
 # REST API client code
 
-* [Example: New card with Python3 and REST API](https://github.com/wekan/wekan/wiki/New-card-with-Python3-and-REST-API)
+* [Example: New card with Python3 and REST API](https://github.com/wekan/wekan-doc/wiki/New-card-with-Python3-and-REST-API)
 * [Python client to REST API](https://github.com/wekan/wekan-python-api-client)
-* [Java](https://github.com/wekan/wekan/wiki/Java)
-* [Wekan Sandstorm cards to CSV using Python](https://github.com/wekan/wekan/wiki/Wekan-Sandstorm-cards-to-CSV-using-Python)
-* [Excel and VBA](https://github.com/wekan/wekan/wiki/Excel-and-VBA)
+* [Java](https://github.com/wekan/wekan-doc/wiki/Java)
+* [Wekan Sandstorm cards to CSV using Python](https://github.com/wekan/wekan-doc/wiki/Wekan-Sandstorm-cards-to-CSV-using-Python)
+* [Excel and VBA](https://github.com/wekan/wekan-doc/wiki/Excel-and-VBA)
 
 # Webhooks
 
 * [Global Webhook](https://github.com/wekan/wekan/pull/2665)
 * [Limiting Webhook data](https://github.com/wekan/wekan/issues/2830)
-* [Receiving Webhooks](https://github.com/wekan/wekan/wiki/Receiving-Webhooks)
-* [Outgoing Webhook to Discord/Slack/RocketChat/Riot](https://github.com/wekan/wekan/wiki/Outgoing-Webhook-to-Discord)
+* [Receiving Webhooks](https://github.com/wekan/wekan-doc/wiki/Receiving-Webhooks)
+* [Outgoing Webhook to Discord/Slack/RocketChat/Riot](https://github.com/wekan/wekan-doc/wiki/Outgoing-Webhook-to-Discord)
 * [Outgoing Webhook to NodeRed](https://github.com/wekan/wekan/issues/2017)
 * [Outgoing Webhook to PowerShell](https://github.com/wekan/wekan/issues/2518)
-* [Security: Webhook and CA](https://github.com/wekan/wekan/wiki/WebHook-And-CA)
-* [Outgoing Webhooks Data](https://github.com/wekan/wekan/wiki/Webhook-data)
-* [Outgoing Webhooks and Let's Encrypt](https://github.com/wekan/wekan/wiki/WebHook-And-CA)
+* [Security: Webhook and CA](https://github.com/wekan/wekan-doc/wiki/WebHook-And-CA)
+* [Outgoing Webhooks Data](https://github.com/wekan/wekan-doc/wiki/Webhook-data)
+* [Outgoing Webhooks and Let's Encrypt](https://github.com/wekan/wekan-doc/wiki/WebHook-And-CA)
 * Outgoing Webhooks [Original Pull Request](https://github.com/wekan/wekan/pull/1119), [multiple Webhooks](https://github.com/wekan/wekan/pull/1199), [more parameters and response order](https://github.com/wekan/wekan/pull/1263)
 
 # <a name="Case-Studies"></a>Case Studies
 
-* [Implementing GDPR](https://github.com/wekan/wekan/wiki/GDPR)
+* [Implementing GDPR](https://github.com/wekan/wekan-doc/wiki/GDPR)
 
 # <a name="Development"></a>Development
 
 * [Kadira integration](https://github.com/wekan/wekan/issues/2152)
-* [Debugging](https://github.com/wekan/wekan/wiki/Debugging)
-* [Developer Docs for Standalone Wekan](https://github.com/wekan/wekan/wiki/Developer-Documentation)
+* [Debugging](https://github.com/wekan/wekan-doc/wiki/Debugging)
+* [Developer Docs for Standalone Wekan](https://github.com/wekan/wekan-doc/wiki/Developer-Documentation)
 * [Developer Docs for Sandstorm Wekan](https://github.com/wekan/wekan-maintainer/wiki/Developing-Wekan-for-Sandstorm)
-* [Adding new Snap setting to code](https://github.com/wekan/wekan/wiki/Adding-new-Snap-settings-to-code)
-* [Directory Structure](https://github.com/wekan/wekan/wiki/Directory-Structure)
+* [Adding new Snap setting to code](https://github.com/wekan/wekan-doc/wiki/Adding-new-Snap-settings-to-code)
+* [Directory Structure](https://github.com/wekan/wekan-doc/wiki/Directory-Structure)
 * [Building Wekan for Sandstorm](https://github.com/wekan/wekan-maintainer/wiki/Building-Wekan-for-Sandstorm)
 * [Docs - Sandstorm etc](https://github.com/wekan/wekan/labels/Documentation)
 * [Beginner](https://github.com/wekan/wekan/labels/Beginner)

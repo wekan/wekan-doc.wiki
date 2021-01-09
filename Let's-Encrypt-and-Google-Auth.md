@@ -1,6 +1,6 @@
 Tested on Ubuntu 16.04 based distro.
 
-Wekan installed with https://github.com/wekan/wekan/wiki/Export-Docker-Mongo-Data
+Wekan installed with https://github.com/wekan/wekan-doc/wiki/Export-Docker-Mongo-Data
 
 ## A) Let's Encrypt support, without Google Auth:
 

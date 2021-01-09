@@ -30,6 +30,6 @@ Related to docker-compose.yml at https://github.com/wekan/wekan , using Docker S
 
 [MongoDB compatible databases](https://github.com/wekan/wekan/issues/2852)
 
-[AWS](https://github.com/wekan/wekan/wiki/AWS)
+[AWS](https://github.com/wekan/wekan-doc/wiki/AWS)
 
-[Azure OIDC](https://github.com/wekan/wekan/wiki/Azure)
+[Azure OIDC](https://github.com/wekan/wekan-doc/wiki/Azure)
